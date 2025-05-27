@@ -5,7 +5,7 @@ Desarrollado en Java usando LibGDX 1.13.1.3 y Amazon Corretto 23.
 
 ## 📌 Contenido
 
-- [1. Introducción](Introducción)
+- [1. Introducción](1. Introducción)
 - [2. Propuesta de Juego](Propuesta-de-Juego)
 - [3. Jugabilidad](Jugabilidad)
 - [4. Roles](Roles)
