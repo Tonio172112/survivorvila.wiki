@@ -5,10 +5,10 @@ Desarrollado en Java usando LibGDX 1.13.1.3 y Amazon Corretto 23.
 
 ## 📌 Contenido
 
-- [1. Introducción](1. Introducción)
-- [2. Propuesta de Juego](Propuesta-de-Juego)
-- [3. Jugabilidad](Jugabilidad)
-- [4. Roles](Roles)
-- [5. Elementos del Juego](Elementos-del-Juego)
-- [6. Interfaz y Controles](Interfaz-y-Controles)
-- [7. Referencias e Inspiración](Referencias-e-Inspiración)
+- [1. Introducción](1.Introducción)
+- [2. Propuesta de Juego](2.Tecnologías_y_Diseño)
+- [3. Jugabilidad](3.Jugabilidad)
+- [4. Roles](4.Roles_Personajes)
+- [5. Elementos del Juego](5.Elementos)
+- [6. Interfaz y Controles](6.Interfaz_y_Controles)
+- [7. Referencias e Inspiración](7.Referencias_e_Inspiración)
